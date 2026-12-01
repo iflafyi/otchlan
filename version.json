@@ -1,12 +1,12 @@
 {
   "game": {
     "package": "ua.dima.otchlan",
-    "versionName": "2.2",
-    "versionCode": 6,
-    "apk": "releases/Otchlan-2.2.apk",
-    "sha256": "aedf404c5e1994cf4ff511b8b4367afe13187f27983c96b79478649435362491",
-    "size": 1495934,
-    "date": "26.11.2026"
+    "versionName": "3.0",
+    "versionCode": 7,
+    "apk": "releases/Otchlan-3.0.apk",
+    "sha256": "e381590556f2e6774a6c2b0a7d1d801e4136b06d4ce296a08a9ecee574f06f5e",
+    "size": 1577854,
+    "date": "01.12.2026"
   },
   "launcher": {
     "versionName": "1.0",
@@ -16,6 +16,11 @@
     "size": 95105
   },
   "news": [
+    {
+      "date": "01.12.2026",
+      "title": "Wyszła wersja 3.0 „Kroniki Ostoi”!",
+      "text": "19 nowych lochów, 50 zadań pobocznych, 13 nowych mieszkańców, drzewo talentów, cechy i poziom 100. Naciśnij „Aktualizuj” — postęp zostaje zachowany, a stare talenty wracają jako punkty."
+    },
     {
       "date": "26.11.2026",
       "title": "Wyszła wersja 2.2!",
@@ -33,6 +38,19 @@
     }
   ],
   "changelog": [
+    {
+      "version": "3.0",
+      "date": "01.12.2026",
+      "items": [
+        "19 nowych lochów: Zapomniane Katakumby, Ossuarium Zakonu, Gniazdo Ghuli, Zatopiona Krypta, Gniazdo Ishtry, Cysterny Sahrim, Nekropolia Kapłanów, Kopalnie Popiołu, Lochy Strażnicy, Katakumby Siedmiu i Otchłań Bez Dna",
+        "Większe strefy — labirynty katakumb, jaskinie i prawie dwa razy większe pustkowia",
+        "50 zadań pobocznych i 13 nowych mieszkańców z własnymi historiami, zaufaniem i opowieściami",
+        "Drzewo talentów: trzy gałęzie (Rzeź, Hart, Szał), 27 talentów",
+        "Cechy: Siła, Zręczność, Witalność i Duch — 3 punkty co poziom",
+        "Poziom maksymalny 100, umiejętności do rangi 20",
+        "Zielarka Mira resetuje talenty i cechy (Zapomnienie)"
+      ]
+    },
     {
       "version": "2.2",
       "date": "26.11.2026",

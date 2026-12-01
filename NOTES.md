@@ -2,7 +2,7 @@
 
 - Repo `iflafyi/otchlan` = kanał aktualizacji gry Otchłań. Launcher (`ua.dima.otchlan.launcher`) czyta
   `https://raw.githubusercontent.com/iflafyi/otchlan/main/version.json` i pobiera APK z `releases/`.
-- Gra: pakiet `ua.dima.otchlan`, aktualnie 2.2 (versionCode 6). Każda nowa wersja: versionCode +1
+- Gra: pakiet `ua.dima.otchlan`, aktualnie 3.0 (versionCode 7). Każda nowa wersja: versionCode +1
   i podpis tym samym kluczem co wcześniej (klucz trzymany prywatnie w archiwum źródeł gry, NIE w tym repo).
 - Wydanie: `python3 tools/publish.py game <apk> <wersja> <versionCode> "zmiany..."`, opcjonalnie
   `tools/publish.py news "Tytuł" "Tekst"`, potem commit + push na `main`.
@@ -11,3 +11,6 @@
   potem `tools/publish.py launcher build/OtchlanLauncher.apk <wersja> <code>` — launcher sam zaproponuje aktualizację.
 - Pierwsza instalacja: Android prosi o „Zezwalaj z tego źródła” dla launchera (jednorazowo).
 - Od v2.2 wszystkie modele 3D i tekstury robimy w Blenderze (skrypty: `tools/blender/` w archiwum źródeł gry).
+- v3.0 (01.12.2026) „Kroniki Ostoi”: 19 nowych lochów (strefy 15–33, wejścia `side`), większe strefy, poziom 100,
+  cechy (3 pkt/poziom), drzewo talentów (3 gałęzie × 5 kręgów), 13 nowych NPC + 50 zadań pobocznych (`src/quests.js`),
+  zapis v3 z migracją z v2. Źródła: archiwum `Otchlan-source_v3.0_*.zip`.
