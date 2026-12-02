@@ -1,12 +1,12 @@
 {
   "game": {
     "package": "ua.dima.otchlan",
-    "versionName": "3.0",
-    "versionCode": 7,
-    "apk": "releases/Otchlan-3.0.apk",
-    "sha256": "e381590556f2e6774a6c2b0a7d1d801e4136b06d4ce296a08a9ecee574f06f5e",
-    "size": 1577854,
-    "date": "01.12.2026"
+    "versionName": "3.1",
+    "versionCode": 8,
+    "apk": "releases/Otchlan-3.1.apk",
+    "sha256": "6fe083daab709592a57193beb27d8962ea82344550718c8e333a0b13a35b743e",
+    "size": 2495358,
+    "date": "02.12.2026"
   },
   "launcher": {
     "versionName": "1.0",
@@ -16,6 +16,11 @@
     "size": 95105
   },
   "news": [
+    {
+      "date": "02.12.2026",
+      "title": "Wyszła wersja 3.1 „Nowi Bohaterowie”!",
+      "text": "Do Ostoi przybywają Nekromanta i Czarodziej. Wybierz bohatera w menu „Postacie” — każda klasa ma osobny zapis, a Twój Barbarzyńca zostaje tam, gdzie był. Naciśnij „Aktualizuj”."
+    },
     {
       "date": "01.12.2026",
       "title": "Wyszła wersja 3.0 „Kroniki Ostoi”!",
@@ -38,6 +43,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "3.1",
+      "date": "02.12.2026",
+      "items": [
+        "Nowa postać: Nekromanta — szkielety ze zwłok wrogów, Kostna Włócznia, Wybuch Zwłok, Klątwa Rozkładu, Armia Umarłych i Kościany Golem",
+        "Nowa postać: Czarodziej — Ognisty Pocisk, Teleportacja, Kula Ognia, Nowa Mrozu, Łańcuch Piorunów i Deszcz Meteorów",
+        "Wybór bohatera: każda klasa ma osobny zapis, Barbarzyńca zostaje tam, gdzie był",
+        "Nowe modele z Blendera: szaty, kościane kolce, czaszki, kosy, kostury, różdżki, berła i golem",
+        "16 nowych legendarnych przedmiotów i osobne drzewo talentów dla każdej klasy"
+      ]
+    },
     {
       "version": "3.0",
       "date": "01.12.2026",
