@@ -1,11 +1,11 @@
 {
   "game": {
     "package": "ua.dima.otchlan",
-    "versionName": "3.2",
-    "versionCode": 9,
-    "apk": "releases/Otchlan-3.2.apk",
-    "sha256": "40e2d868530bd07c599daccfd14e8447afca161b2d3ec139526bdc8114a0d909",
-    "size": 2511742,
+    "versionName": "3.3",
+    "versionCode": 10,
+    "apk": "releases/Otchlan-3.3.apk",
+    "sha256": "9aaa0beb6abdcebd80ad4e6e71acf3abeda374b700d820ff2e3bbbfd61fcc90f",
+    "size": 3015550,
     "date": "04.12.2026"
   },
   "launcher": {
@@ -16,6 +16,11 @@
     "size": 95105
   },
   "news": [
+    {
+      "date": "04.12.2026",
+      "title": "Wyszła wersja 3.3 „Ruiny i Ossuaria”!",
+      "text": "Katakumby ożyły — ściany z kości, świece, całuny i pajęczyny. Na otwartych mapach czekają ruiny strzeżone przez Strażnika Ruin, a za nim zapieczętowany Relikwiarz pełen łupów. Naprawiono też czarne mignięcie ekranu. Naciśnij „Aktualizuj”."
+    },
     {
       "date": "04.12.2026",
       "title": "Wyszła wersja 3.2!",
@@ -40,14 +45,21 @@
       "date": "26.11.2026",
       "title": "Wyszła wersja 2.0 „Władca Popiołu”!",
       "text": "Dwa nowe akty, nowe potwory, legendarne przedmioty i nowe umiejętności. Naciśnij „Aktualizuj” — postęp zostaje zachowany."
-    },
-    {
-      "date": "25.11.2026",
-      "title": "Launcher Otchłani jest gotowy",
-      "text": "Od teraz wszystkie aktualizacje gry pojawią się tutaj. Gdy wyjdzie nowa wersja, wystarczy nacisnąć „Aktualizuj” — postęp gry zostaje zachowany."
     }
   ],
   "changelog": [
+    {
+      "version": "3.3",
+      "date": "04.12.2026",
+      "items": [
+        "Naprawiono czarne mignięcie ekranu (mniej więcej co 30 sekund)",
+        "Katakumby i krypty pełne detali: ściany-ossuaria z czaszkami, nisze z całunami i świecami, skuci szkieleci, pajęczyny, urny i ołtarze",
+        "Ruiny na otwartych mapach (strefy 1, 6, 11): zburzone mury, kolumny, łuk, paleniska",
+        "Nowy mini-boss: Strażnik Ruin z orszakiem — pokonaj go, by otworzyć zapieczętowany Relikwiarz",
+        "Relikwiarz daje 3–4 przedmioty (pierwszy rzadki+), szansę na legendarny, dużo złota i mikstury",
+        "Nowe modele otoczenia z Blendera"
+      ]
+    },
     {
       "version": "3.2",
       "date": "04.12.2026",

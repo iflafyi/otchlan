@@ -2,7 +2,7 @@
 
 - Repo `iflafyi/otchlan` = kanał aktualizacji gry Otchłań. Launcher (`ua.dima.otchlan.launcher`) czyta
   `https://raw.githubusercontent.com/iflafyi/otchlan/main/version.json` i pobiera APK z `releases/`.
-- Gra: pakiet `ua.dima.otchlan`, aktualnie 3.2 (versionCode 9). Każda nowa wersja: versionCode +1
+- Gra: pakiet `ua.dima.otchlan`, aktualnie 3.3 (versionCode 10). Każda nowa wersja: versionCode +1
   i podpis tym samym kluczem co wcześniej (klucz trzymany prywatnie w archiwum źródeł gry, NIE w tym repo).
 - Wydanie: `python3 tools/publish.py game <apk> <wersja> <versionCode> "zmiany..."`, opcjonalnie
   `tools/publish.py news "Tytuł" "Tekst"`, potem commit + push na `main`.
@@ -22,3 +22,7 @@
   walka wręcz Nekromanty/Czarodzieja (`s.melee`, `doCasterMelee`, przycisk `#bMode`), mapa zapamiętana na stałe (`s.maps[zone]`,
   bitmapa base64, ważna przy tym samym ziarnie; `setDiff` nie losuje już nowych układów), pełna mapa po dotknięciu minimapy.
   Źródła: archiwum `Otchlan-source_v3.2_*.zip`.
+- v3.3 (04.12.2026) „Ruiny i Ossuaria”: naprawione czarne mignięcie (zmiana rozdzielczości odłożona przed `renderer.render`, `pendingRes`),
+  wystrój katakumb (`decorCatacomb` w `level.js`: ossuaria, nisze z całunami, świece `L.glows`, pajęczyny, urny, ołtarze), ruiny w strefach 1/6/11
+  (`placeRuins`), mini-boss Strażnik Ruin (`RUIN_GUARD`) + Relikwiarz (`type: 'relic'`), modele z Blendera `tools/blender/world_props.py` → `src/bprops.js`.
+  Źródła: archiwum `Otchlan-source_v3.3_*.zip`.
