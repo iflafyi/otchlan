@@ -1,12 +1,12 @@
 {
   "game": {
     "package": "ua.dima.otchlan",
-    "versionName": "3.1",
-    "versionCode": 8,
-    "apk": "releases/Otchlan-3.1.apk",
-    "sha256": "6fe083daab709592a57193beb27d8962ea82344550718c8e333a0b13a35b743e",
-    "size": 2495358,
-    "date": "02.12.2026"
+    "versionName": "3.2",
+    "versionCode": 9,
+    "apk": "releases/Otchlan-3.2.apk",
+    "sha256": "40e2d868530bd07c599daccfd14e8447afca161b2d3ec139526bdc8114a0d909",
+    "size": 2511742,
+    "date": "04.12.2026"
   },
   "launcher": {
     "versionName": "1.0",
@@ -16,6 +16,11 @@
     "size": 95105
   },
   "news": [
+    {
+      "date": "04.12.2026",
+      "title": "Wyszła wersja 3.2!",
+      "text": "Gra działa szybciej (nowa grafika „Minimalna” i limit FPS w Menu), ekwipunek pokazuje postać i prawdziwe modele przedmiotów, Nekromanta i Czarodziej walczą też wręcz, a mapa pamięta odkryte miejsca. Naciśnij „Aktualizuj”."
+    },
     {
       "date": "02.12.2026",
       "title": "Wyszła wersja 3.1 „Nowi Bohaterowie”!",
@@ -43,6 +48,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "3.2",
+      "date": "04.12.2026",
+      "items": [
+        "Wydajność: nowa grafika „Minimalna” dla słabszych telefonów, limit FPS 30/45/60 i licznik FPS w Menu",
+        "Ekwipunek 3D: postać w ekwipunku (obracaj palcem), a ikony to prawdziwe modele — miecz jest mieczem, kosa kosą, kostur kosturem",
+        "Nekromanta i Czarodziej mogą walczyć wręcz — przycisk obok ataku przełącza tryb (kosa przeklina, kostur mrozi)",
+        "Mapa pamięta odkryte miejsca na zawsze; dotknij minimapy, by zobaczyć całą mapę strefy",
+        "Zmiana poziomu trudności nie zmienia już układu stref"
+      ]
+    },
     {
       "version": "3.1",
       "date": "02.12.2026",

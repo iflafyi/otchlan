@@ -2,7 +2,7 @@
 
 - Repo `iflafyi/otchlan` = kanał aktualizacji gry Otchłań. Launcher (`ua.dima.otchlan.launcher`) czyta
   `https://raw.githubusercontent.com/iflafyi/otchlan/main/version.json` i pobiera APK z `releases/`.
-- Gra: pakiet `ua.dima.otchlan`, aktualnie 3.1 (versionCode 8). Każda nowa wersja: versionCode +1
+- Gra: pakiet `ua.dima.otchlan`, aktualnie 3.2 (versionCode 9). Każda nowa wersja: versionCode +1
   i podpis tym samym kluczem co wcześniej (klucz trzymany prywatnie w archiwum źródeł gry, NIE w tym repo).
 - Wydanie: `python3 tools/publish.py game <apk> <wersja> <versionCode> "zmiany..."`, opcjonalnie
   `tools/publish.py news "Tytuł" "Tekst"`, potem commit + push na `main`.
@@ -17,3 +17,8 @@
 - v3.1 (02.12.2026) „Nowi Bohaterowie”: klasy Nekromanta i Czarodziej (`src/classes.js`), wybór postaci, osobne zapisy
   (`otchlan_save_v1` barbarzyńca, `otchlan_save_nekro`, `otchlan_save_czar`), sługi i zwłoki, modele z Blendera
   (`tools/blender/hero_parts.py` → `src/bparts.js`). Źródła: archiwum `Otchlan-source_v3.1_*.zip`.
+- v3.2 (04.12.2026): wydajność (grafika „Minimalna” = `quality: -1`: Lambert zamiast PBR, bez pochodni, render 0.8×; limit FPS 30/45/60;
+  licznik FPS), ekwipunek 3D (postać + ikony renderowane z modeli 3D przez render target, `itemIcon`/`heroPreview` w `game.js`),
+  walka wręcz Nekromanty/Czarodzieja (`s.melee`, `doCasterMelee`, przycisk `#bMode`), mapa zapamiętana na stałe (`s.maps[zone]`,
+  bitmapa base64, ważna przy tym samym ziarnie; `setDiff` nie losuje już nowych układów), pełna mapa po dotknięciu minimapy.
+  Źródła: archiwum `Otchlan-source_v3.2_*.zip`.
