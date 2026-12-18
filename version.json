@@ -1,12 +1,12 @@
 {
   "game": {
     "package": "ua.dima.otchlan",
-    "versionName": "3.3",
-    "versionCode": 10,
-    "apk": "releases/Otchlan-3.3.apk",
-    "sha256": "9aaa0beb6abdcebd80ad4e6e71acf3abeda374b700d820ff2e3bbbfd61fcc90f",
-    "size": 3015550,
-    "date": "04.12.2026"
+    "versionName": "3.5",
+    "versionCode": 12,
+    "apk": "releases/Otchlan-3.5.apk",
+    "sha256": "910c181fd2b8b97374381e82ddefa16839bfb7d40d8c4b38475088988903ea06",
+    "size": 3814270,
+    "date": "18.12.2026"
   },
   "launcher": {
     "versionName": "1.0",
@@ -16,6 +16,11 @@
     "size": 95105
   },
   "news": [
+    {
+      "date": "18.12.2026",
+      "title": "Wyszła wersja 3.5 „Jubiler”!",
+      "text": "W osadach zamieszkał Jubiler Oskar, szlifierz kamieni. Do tego wszystko z 3.4 „Kamienie i Kości”: gniazda w zbrojach, kamienie umiejętności i wsparcia, nowy boss Ossarion, Król Kości, oraz kapliczki z błogosławieństwami. Naciśnij „Aktualizuj”."
+    },
     {
       "date": "04.12.2026",
       "title": "Wyszła wersja 3.3 „Ruiny i Ossuaria”!",
@@ -40,14 +45,21 @@
       "date": "26.11.2026",
       "title": "Wyszła wersja 2.2!",
       "text": "Nowe tekstury świata z Blendera, płynąca lawa i widoczny ekwipunek na bohaterze. Naciśnij „Aktualizuj” — postęp zostaje zachowany."
-    },
-    {
-      "date": "26.11.2026",
-      "title": "Wyszła wersja 2.0 „Władca Popiołu”!",
-      "text": "Dwa nowe akty, nowe potwory, legendarne przedmioty i nowe umiejętności. Naciśnij „Aktualizuj” — postęp zostaje zachowany."
     }
   ],
   "changelog": [
+    {
+      "version": "3.5",
+      "date": "18.12.2026",
+      "items": [
+        "Nowy NPC w osadach: Jubiler Oskar, szlifierz kamieni — sklep z kamieniami, które rosną w siłę razem z bohaterem",
+        "Gniazda w zbrojach — Kowal wierci nowe gniazda (zakładka Gniazda)",
+        "Kamienie umiejętności: 8 nowych umiejętności dla wszystkich klas (klawisze 6–8)",
+        "Kamienie wsparcia: więcej pocisków, obszar, echo, kradzież życia, podpalenie, zamrożenie — do poziomu 20",
+        "Nowy boss Ossarion, Król Kości w Tronie Ossariona (zadanie u Mnicha) i unikat Kościany Pancerz Ossariona",
+        "Kapliczki z kryształem: 60 s błogosławieństwa Gniewu, Wichru, Kamienia, Mądrości lub Kryształu"
+      ]
+    },
     {
       "version": "3.3",
       "date": "04.12.2026",

@@ -2,7 +2,7 @@
 
 - Repo `iflafyi/otchlan` = kanał aktualizacji gry Otchłań. Launcher (`ua.dima.otchlan.launcher`) czyta
   `https://raw.githubusercontent.com/iflafyi/otchlan/main/version.json` i pobiera APK z `releases/`.
-- Gra: pakiet `ua.dima.otchlan`, aktualnie 3.3 (versionCode 10). Każda nowa wersja: versionCode +1
+- Gra: pakiet `ua.dima.otchlan`, aktualnie 3.5 (versionCode 12). Każda nowa wersja: versionCode +1
   i podpis tym samym kluczem co wcześniej (klucz trzymany prywatnie w archiwum źródeł gry, NIE w tym repo).
 - Wydanie: `python3 tools/publish.py game <apk> <wersja> <versionCode> "zmiany..."`, opcjonalnie
   `tools/publish.py news "Tytuł" "Tekst"`, potem commit + push na `main`.
@@ -26,3 +26,8 @@
   wystrój katakumb (`decorCatacomb` w `level.js`: ossuaria, nisze z całunami, świece `L.glows`, pajęczyny, urny, ołtarze), ruiny w strefach 1/6/11
   (`placeRuins`), mini-boss Strażnik Ruin (`RUIN_GUARD`) + Relikwiarz (`type: 'relic'`), modele z Blendera `tools/blender/world_props.py` → `src/bprops.js`.
   Źródła: archiwum `Otchlan-source_v3.3_*.zip`.
+- v3.4 „Kamienie i Kości”: gniazda w przedmiotach (Kowal, zakładka Gniazda), 8 kamieni umiejętności (klawisze 6–8) + kamienie wsparcia
+  (do poz. 20), boss Ossarion, Król Kości (Tron Ossariona, zadanie u Mnicha), unikat Kościany Pancerz Ossariona, kapliczki (60 s błogosławieństw).
+  Nie była wydana w launcherze osobno — weszła razem z 3.5.
+- v3.5 (17.12.2026) „Jubiler”: NPC Jubiler Oskar (`gemmer`), sklep z kamieniami (poziom kamieni rośnie co 5 poziomów bohatera).
+  Wydana w launcherze 18.12.2026 (versionCode 12). Źródła: archiwum `Otchlan-source_v3.5_*.zip`.
