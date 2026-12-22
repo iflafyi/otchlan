@@ -1,10 +1,10 @@
 {
   "game": {
     "package": "ua.dima.otchlan",
-    "versionName": "3.7",
-    "versionCode": 14,
-    "apk": "releases/Otchlan-3.7.apk",
-    "sha256": "66ad05e91df1795f982ee24c30a58d55ddf16a87b5da036d8688746cd9782677",
+    "versionName": "3.7.1",
+    "versionCode": 15,
+    "apk": "releases/Otchlan-3.7.1.apk",
+    "sha256": "0284cca3ffb607a93532a86c66549f68c507db007b94a19e7d578d7ea81f7fb5",
     "size": 45192385,
     "date": "22.12.2026"
   },
@@ -16,6 +16,11 @@
     "size": 95105
   },
   "news": [
+    {
+      "date": "22.12.2026",
+      "title": "Wersja 3.7.1 — poprawka ekwipunku",
+      "text": "Naprawiliśmy pocięte i powielone obrazki przedmiotów oraz bohatera w ekwipunku, które pojawiały się na niektórych telefonach. Naciśnij „Aktualizuj” — postęp zostaje zachowany."
+    },
     {
       "date": "22.12.2026",
       "title": "Wyszła wersja 3.7 „Królestwo Kości”!",
@@ -40,14 +45,17 @@
       "date": "02.12.2026",
       "title": "Wyszła wersja 3.1 „Nowi Bohaterowie”!",
       "text": "Do Ostoi przybywają Nekromanta i Czarodziej. Wybierz bohatera w menu „Postacie” — każda klasa ma osobny zapis, a Twój Barbarzyńca zostaje tam, gdzie był. Naciśnij „Aktualizuj”."
-    },
-    {
-      "date": "01.12.2026",
-      "title": "Wyszła wersja 3.0 „Kroniki Ostoi”!",
-      "text": "19 nowych lochów, 50 zadań pobocznych, 13 nowych mieszkańców, drzewo talentów, cechy i poziom 100. Naciśnij „Aktualizuj” — postęp zostaje zachowany, a stare talenty wracają jako punkty."
     }
   ],
   "changelog": [
+    {
+      "version": "3.7.1",
+      "date": "22.12.2026",
+      "items": [
+        "Naprawiony ekwipunek: na niektórych telefonach obrazki przedmiotów i bohater były pocięte i powielone",
+        "Zapisane postacie zostają bez zmian"
+      ]
+    },
     {
       "version": "3.7",
       "date": "22.12.2026",

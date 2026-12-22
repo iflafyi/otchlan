@@ -35,3 +35,4 @@
   Nie była wydana w launcherze osobno — weszła razem z 3.7. Kodu Rust nie ma w tym repo.
 - v3.7 (22.12.2026) „Królestwo Kości”: akt IV (strefy 35–40), boss Kościej i trzej strażnicy, NPC Grzechot, zadania 14–18, unikat Korona Kościeja.
   Wydana w launcherze 22.12.2026 (versionCode 14).
+- v3.7.1 (22.12.2026): naprawione obrazki przedmiotów i bohatera w ekwipunku na telefonach z kafelkowym GPU. Wydana w launcherze 22.12.2026 (versionCode 15).
