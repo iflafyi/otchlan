@@ -31,3 +31,9 @@
   Nie była wydana w launcherze osobno — weszła razem z 3.5.
 - v3.5 (17.12.2026) „Jubiler”: NPC Jubiler Oskar (`gemmer`), sklep z kamieniami (poziom kamieni rośnie co 5 poziomów bohatera).
   Wydana w launcherze 18.12.2026 (versionCode 12). Źródła: archiwum `Otchlan-source_v3.5_*.zip`.
+- v3.6 (22.12.2026) „Nowy silnik”: gra przepisana z JS/WebView na natywny Rust (glow/GLES3 + egui, workspace `crates/`), versionCode 13,
+  minSdk 26 (Android 8+). Autor sprawdził grę: silnik bardzo mu się podoba, wszystko działa — dalej rozwijamy tę wersję, nie JS.
+  Zapisy z 3.5 przenosi `SaveMigration.java` + `storage.rs`. **Jeszcze nie wydana w launcherze** (`version.json` nadal 3.5).
+  Najpierw przeczytaj `STATUS.md` (stan, budowanie, co niesprawdzone) i `CONTRACT.md` w archiwum `Otchlan-source_v3.6-Rust_*.zip`;
+  kodu Rust nie ma w tym repo. Klucz podpisu: w archiwum źródeł v3.3, NIE w archiwum 3.6 — do nowego czatu wgraj oba.
+  Następny krok: wydanie (`tools/publish.py game <apk> 3.6 13 "zmiany..."` + news, push na `main` po zgodzie autora).
