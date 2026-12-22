@@ -31,3 +31,7 @@
   Nie była wydana w launcherze osobno — weszła razem z 3.5.
 - v3.5 (17.12.2026) „Jubiler”: NPC Jubiler Oskar (`gemmer`), sklep z kamieniami (poziom kamieni rośnie co 5 poziomów bohatera).
   Wydana w launcherze 18.12.2026 (versionCode 12). Źródła: archiwum `Otchlan-source_v3.5_*.zip`.
+- v3.6 (22.12.2026) „Nowy silnik”: gra przepisana z JS/WebView na natywny Rust, minSdk 26 (Android 8+), zapisy z 3.5 przenoszą się same.
+  Nie była wydana w launcherze osobno — weszła razem z 3.7. Kodu Rust nie ma w tym repo.
+- v3.7 (22.12.2026) „Królestwo Kości”: akt IV (strefy 35–40), boss Kościej i trzej strażnicy, NPC Grzechot, zadania 14–18, unikat Korona Kościeja.
+  Wydana w launcherze 22.12.2026 (versionCode 14).

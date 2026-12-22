@@ -1,12 +1,12 @@
 {
   "game": {
     "package": "ua.dima.otchlan",
-    "versionName": "3.5",
-    "versionCode": 12,
-    "apk": "releases/Otchlan-3.5.apk",
-    "sha256": "910c181fd2b8b97374381e82ddefa16839bfb7d40d8c4b38475088988903ea06",
-    "size": 3814270,
-    "date": "18.12.2026"
+    "versionName": "3.7",
+    "versionCode": 14,
+    "apk": "releases/Otchlan-3.7.apk",
+    "sha256": "66ad05e91df1795f982ee24c30a58d55ddf16a87b5da036d8688746cd9782677",
+    "size": 45192385,
+    "date": "22.12.2026"
   },
   "launcher": {
     "versionName": "1.0",
@@ -16,6 +16,11 @@
     "size": 95105
   },
   "news": [
+    {
+      "date": "22.12.2026",
+      "title": "Wyszła wersja 3.7 „Królestwo Kości”!",
+      "text": "Akt IV: mosty z żeber nad otchłanią, Katedra Kości i Kościej, którego strzegą trzej strażnicy. Do tego zupełnie nowy silnik gry. Aktualizacja ma około 45 MB i wymaga Androida 8 lub nowszego. Naciśnij „Aktualizuj” — postęp zostaje zachowany."
+    },
     {
       "date": "18.12.2026",
       "title": "Wyszła wersja 3.5 „Jubiler”!",
@@ -40,14 +45,22 @@
       "date": "01.12.2026",
       "title": "Wyszła wersja 3.0 „Kroniki Ostoi”!",
       "text": "19 nowych lochów, 50 zadań pobocznych, 13 nowych mieszkańców, drzewo talentów, cechy i poziom 100. Naciśnij „Aktualizuj” — postęp zostaje zachowany, a stare talenty wracają jako punkty."
-    },
-    {
-      "date": "26.11.2026",
-      "title": "Wyszła wersja 2.2!",
-      "text": "Nowe tekstury świata z Blendera, płynąca lawa i widoczny ekwipunek na bohaterze. Naciśnij „Aktualizuj” — postęp zostaje zachowany."
     }
   ],
   "changelog": [
+    {
+      "version": "3.7",
+      "date": "22.12.2026",
+      "items": [
+        "Akt IV „Królestwo Kości”: Przystań Umarłych, Mosty Żeber nad otchłanią, Katedra Kości, Kręgosłup Świata, Szpikowe Groty i Tron Kościeja",
+        "Nowy boss: Kościej, Pierwszy Umarły — nietykalny, dopóki stoją jego trzej strażnicy: Zgniatacz, Żniwiarz i Mora",
+        "Grzechot, szkielet, który odmówił służby: 5 nowych zadań głównych i 3 poboczne",
+        "Nowi wrogowie i unikat Korona Kościeja",
+        "Zupełnie nowy silnik (z wersji 3.6): gra napisana od nowa jako aplikacja natywna",
+        "Zapisane postacie z 3.5 przenoszą się same, a po ukończeniu aktu III od razu zaczynasz akt IV",
+        "Wymagany Android 8 lub nowszy; gra zajmuje teraz około 45 MB"
+      ]
+    },
     {
       "version": "3.5",
       "date": "18.12.2026",
